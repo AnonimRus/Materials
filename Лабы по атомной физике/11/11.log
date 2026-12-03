@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2024.9.28)  13 OCT 2026 21:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2024.9.28)  2 DEC 2026 09:10
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**./1.tex
-(1.tex
+**./11.tex
+(11.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-04>
 (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -1069,29 +1069,61 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthC=\skip68
 \f@nch@widthR=\skip69
 \@temptokenb=\toks47
-) (1.aux)
-\openout1 = `1.aux'.
+) (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 23.
-LaTeX Font Info:    ... okay on input line 23.
+(C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen286
+\captionmargin=\dimen287
+\caption@leftmargin=\dimen288
+\caption@rightmargin=\dimen289
+\caption@width=\dimen290
+\caption@indent=\dimen291
+\caption@parindent=\dimen292
+\caption@hangindent=\dimen293
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count321
+\c@continuedfloat=\count322
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+) (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.st
+y
+Package: setspace 2022/12/04 v6.7b set line spacing
+) (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen294
+\ar@mcellbox=\box68
+\extrarowheight=\dimen295
+\NC@list=\toks48
+\extratabsurround=\skip70
+\backup@length=\skip71
+\ar@cellbox=\box69
+)
+(11.aux)
+\openout1 = `11.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 39.
+LaTeX Font Info:    ... okay on input line 39.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1101,16 +1133,16 @@ LaTeX Font Info:    ... okay on input line 23.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(42.67912pt, 512.14963pt, 42.67912pt)
+* h-part:(L,W,R)=(85.35826pt, 483.69687pt, 28.45274pt)
 * v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=512.14963pt
+* \textwidth=483.69687pt
 * \textheight=731.23584pt
-* \oddsidemargin=-29.59087pt
-* \evensidemargin=-29.59087pt
+* \oddsidemargin=13.08827pt
+* \evensidemargin=13.08827pt
 * \topmargin=-47.28133pt
-* \headheight=14.5pt
+* \headheight=12.0pt
 * \headsep=19.91684pt
 * \topskip=12.0pt
 * \footskip=28.45274pt
@@ -1127,27 +1159,27 @@ LaTeX Font Info:    ... okay on input line 23.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \th on input line 23.
-Package hyperref Info: Link coloring ON on input line 23.
-(1.out) (1.out)
+LaTeX Info: Redefining \th on input line 39.
+Package hyperref Info: Link coloring ON on input line 39.
+(11.out) (11.out)
 \@outlinefile=\write4
-\openout4 = `1.out'.
+\openout4 = `11.out'.
 
 
 (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
 kii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count321
-\scratchdimen=\dimen286
-\scratchbox=\box68
-\nofMPsegments=\count322
-\nofMParguments=\count323
-\everyMPshowfont=\toks48
-\MPscratchCnt=\count324
-\MPscratchDim=\dimen287
-\MPnumerator=\count325
-\makeMPintoPDFobject=\count326
-\everyMPtoPDFconversion=\toks49
+\scratchcounter=\count323
+\scratchdimen=\dimen296
+\scratchbox=\box70
+\nofMPsegments=\count324
+\nofMParguments=\count325
+\everyMPshowfont=\toks49
+\MPscratchCnt=\count326
+\MPscratchDim=\dimen297
+\MPnumerator=\count327
+\makeMPintoPDFobject=\count328
+\everyMPtoPDFconversion=\toks50
 )
 (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
 base.sty
@@ -1159,75 +1191,87 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package pgfplots notification 'compat/show suggested version=true': you might b
-enefit from \pgfplotsset{compat=1.18} (current compat level: 1.9).
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-<logoyargu.png, id=58, 1686.3pt x 413.545pt>
-File: logoyargu.png Graphic file (type png)
-<use logoyargu.png>
-Package pdftex.def Info: logoyargu.png  used on input line 31.
-(pdftex.def)             Requested size: 134.90675pt x 33.08427pt.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 35.
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+[1
+
+{C:/Users/ruslan/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 73.
+
 
 (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 35.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 73.
 
 
 (C:\Users\ruslan\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-[1
+Overfull \hbox (2.1438pt too wide) in paragraph at lines 106--107
+[]\T2A/cmr/m/n/12 Интенсивность из-лу-че-ния про-пор-ци-о-наль-на термо-ЭДС $\O
+ML/cmm/m/it/12 U[]$ \T2A/cmr/m/n/12 тер-мо-элек-три-че-ско-го эле-
+ []
 
-{C:/Users/ruslan/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./logoyargu
-.png (PNG copy)>]
-Overfull \hbox (34.65833pt too wide) in paragraph at lines 104--105
+[2]
+<1.png, id=73, 579.3645pt x 242.1045pt>
+File: 1.png Graphic file (type png)
+<use 1.png>
+Package pdftex.def Info: 1.png  used on input line 127.
+(pdftex.def)             Requested size: 284.52756pt x 118.90192pt.
+ [3 <./1.png>]
+Overfull \hbox (5.54964pt too wide) in paragraph at lines 216--217
  [][] 
  []
 
-[2] [3
-pdfTeX warning (ext4): destination with the same identifier (name{table.1}) has
- been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.178 	
-       
-pdfTeX warning (ext4): destination with the same identifier (name{figure.1}) ha
-s been already used, duplicate ignored
-<argument> ...shipout:D \box_use:N \l_shipout_box 
-                                                  \__shipout_drop_firstpage_...
-l.178 	
-       ] [4] (1.aux)
+[4] [5] [6]
+Overfull \hbox (10.10553pt too wide) in paragraph at lines 288--289
+[]\T2A/cmr/m/n/12 Алексеев В. П., Немен-ко Е. О. Ла-бо-ра-тор-ная ра-бо-та ќ 11
+. За-кон Стефана-Больцмана. --
+ []
+
+[7] (11.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-04>
  ***********
-Package rerunfilecheck Info: File `1.out' has not changed.
-(rerunfilecheck)             Checksum: C641227818309932761AFC4947AC8F3B;2796.
+Package rerunfilecheck Info: File `11.out' has not changed.
+(rerunfilecheck)             Checksum: E077984A82D9AC18394A95CE0927768C;3255.
  ) 
 Here is how much of TeX's memory you used:
- 34487 strings out of 474486
- 791145 string characters out of 5743283
- 1941542 words of memory out of 5000000
- 56206 multiletter control sequences out of 15000+600000
- 570833 words of font info for 64 fonts, out of 8000000 for 9000
+ 36006 strings out of 474486
+ 820716 string characters out of 5743283
+ 1959542 words of memory out of 5000000
+ 57687 multiletter control sequences out of 15000+600000
+ 576660 words of font info for 81 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 99i,19n,107p,723b,2271s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1
-440.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\
-larm0800.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dp
-i600\labx1728.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t
-2a/dpi600\larm1200.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh
-/lh-t2a/dpi600\labx1200.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfo
-ur/lh/lh-t2a/dpi600\lacc1200.pk><C:/Users/ruslan/AppData/Local/Programs/MiKTeX/
-fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/ruslan/AppData/Local/Progra
-ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/ruslan/AppData/Loc
-al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/ruslan/App
-Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on 1.pdf (4 pages, 229177 bytes).
+ 99i,21n,107p,1098b,2356s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\lati0
+800.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\
+lati1200.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dp
+i600\larm1095.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t
+2a/dpi600\labx1440.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfour/lh
+/lh-t2a/dpi600\larm0800.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk/ljfo
+ur/lh/lh-t2a/dpi600\labx1728.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fonts/pk
+/ljfour/lh/lh-t2a/dpi600\labx1200.pk> <C:\Users\ruslan\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/lh/lh-t2a/dpi600\larm1200.pk><C:/Users/ruslan/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/ruslan/AppData/Lo
+cal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/ruslan/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Use
+rs/ruslan/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pf
+b><C:/Users/ruslan/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmr10.pfb><C:/Users/ruslan/AppData/Local/Programs/MiKTeX/fonts/type1/public/am
+sfonts/cm/cmr12.pfb><C:/Users/ruslan/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmr6.pfb><C:/Users/ruslan/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/ruslan/AppData/Local/Programs/MiK
+TeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/ruslan/AppData/Local/Pr
+ograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on 11.pdf (7 pages, 316423 bytes).
 PDF statistics:
- 360 PDF objects out of 1000 (max. 8388607)
- 22 named destinations out of 1000 (max. 500000)
- 122 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 485 PDF objects out of 1000 (max. 8388607)
+ 43 named destinations out of 1000 (max. 500000)
+ 106 words of extra memory for PDF output out of 10000 (max. 10000000)
 
