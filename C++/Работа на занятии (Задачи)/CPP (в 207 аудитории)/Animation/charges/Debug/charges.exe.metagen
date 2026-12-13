@@ -1,0 +1,47 @@
+  charges.Form1.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly charges, Version=1.0.*, Culture=Инвариантный язык (Инвариантная страна): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly Microsoft.VisualC, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Class charges.Form1: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Double x1 : Public
+    Double y1 : Public
+    Double x2 : Public
+    Double y2 : Public
+    Double vx1 : Public
+    Double vy1 : Public
+    Double vx2 : Public
+    Double vy2 : Public
+    Double m1 : Public
+    Double m2 : Public
+    Double q1 : Public
+    Double q2 : Public
+    Int32 xp1 : Public
+    Int32 yp1 : Public
+    Int32 xp2 : Public
+    Int32 yp2 : Public
+    Int32 xp10 : Public
+    Int32 yp10 : Public
+    Int32 xp20 : Public
+    Int32 yp20 : Public
+    Int32 xp0 : Public
+    Int32 yp0 : Public
+    System.Drawing.Graphics holst : Public
