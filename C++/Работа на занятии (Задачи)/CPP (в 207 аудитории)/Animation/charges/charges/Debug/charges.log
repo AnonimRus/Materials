@@ -1,0 +1,36 @@
+﻿Построение начато 08.12.2026 9:33:00.
+     1>Проект "C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в 207 аудитории)\Animation\charges\charges\charges.vcxproj" в узле 2 (целевые объекты build).
+     1>InitializeBuildStatus:
+         Создание "Debug\charges.unsuccessfulbuild", так как было задано "AlwaysCreate".
+       GenerateTargetFrameworkMonikerAttribute:
+       Целевой объект "GenerateTargetFrameworkMonikerAttribute" пропускается, так как все выходные файлы актуальны по отношению к входным.
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0" /Zi /clr:pure /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _UNICODE /D UNICODE /EHa /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\charges.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /TP /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Core.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Data.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Drawing.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Windows.Forms.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Xml.dll" /analyze- /errorReport:prompt charges.cpp /clr:nostdlib 
+         charges.cpp
+     1>c:\users\ruslan\desktop\материалы\materials\c++\работа на занятии (задачи)\cpp (в 207 аудитории)\animation\charges\charges\Form1.h(478): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+     1>c:\users\ruslan\desktop\материалы\materials\c++\работа на занятии (задачи)\cpp (в 207 аудитории)\animation\charges\charges\Form1.h(479): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+     1>c:\users\ruslan\desktop\материалы\materials\c++\работа на занятии (задачи)\cpp (в 207 аудитории)\animation\charges\charges\Form1.h(482): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+     1>c:\users\ruslan\desktop\материалы\materials\c++\работа на занятии (задачи)\cpp (в 207 аудитории)\animation\charges\charges\Form1.h(483): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+         Для всех выходных данных обновления не требуется.
+       CoreResGen:
+         Отсутствуют ресурсы, устаревшие по отношению к файлам своих источников. Пропуск формирования ресурсов.
+       ResourceCompile:
+         Для всех выходных данных обновления не требуется.
+       Link:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в 207 аудитории)\Animation\charges\Debug\charges.exe" /INCREMENTAL /NOLOGO /ASSEMBLYRESOURCE:Debug\charges.Form1.resources /MANIFEST /ManifestFile:"Debug\charges.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в 207 аудитории)\Animation\charges\Debug\charges.pdb" /ASSEMBLYDEBUG /SUBSYSTEM:WINDOWS /TLBID:1 /ENTRY:"main" /DYNAMICBASE /FIXED:NO /NXCOMPAT /MACHINE:X86 Debug\app.res
+         Debug\AssemblyInfo.obj
+         Debug\charges.obj
+         Debug\stdafx.obj
+         "Debug\.NETFramework,Version=v4.0.AssemblyAttributes.obj"
+         charges.vcxproj -> C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в 207 аудитории)\Animation\charges\Debug\charges.exe
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /outputresource:"C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в 207 аудитории)\Animation\charges\Debug\charges.exe;#1" /manifest Debug\charges.exe.intermediate.manifest
+       FinalizeBuildStatus:
+         Файл "Debug\charges.unsuccessfulbuild" удаляется.
+         Обращение к "Debug\charges.lastbuildstate".
+     1>Построение проекта "C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в 207 аудитории)\Animation\charges\charges\charges.vcxproj" завершено (целевые объекты build).
+
+Построение успешно завершено.
+
+Затраченное время: 00:00:01.26
