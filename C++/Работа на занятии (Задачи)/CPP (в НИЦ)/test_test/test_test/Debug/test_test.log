@@ -1,0 +1,32 @@
+﻿Построение начато 15.12.2026 9:04:15.
+     1>Проект "C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в НИЦ)\test_test\test_test\test_test.vcxproj" в узле 2 (целевые объекты build).
+     1>InitializeBuildStatus:
+         Создание "Debug\test_test.unsuccessfulbuild", так как было задано "AlwaysCreate".
+       GenerateTargetFrameworkMonikerAttribute:
+       Целевой объект "GenerateTargetFrameworkMonikerAttribute" пропускается, так как все выходные файлы актуальны по отношению к входным.
+       ClCompile:
+         Для всех выходных данных обновления не требуется.
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /AI"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0" /Zi /clr:pure /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _UNICODE /D UNICODE /EHa /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Yu"StdAfx.h" /Fp"Debug\test_test.pch" /Fo"Debug\\" /Fd"Debug\vc100.pdb" /TP /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Core.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Data.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Drawing.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Windows.Forms.dll" /FU"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0\System.Xml.dll" /analyze- /errorReport:prompt test_test.cpp /clr:nostdlib 
+         test_test.cpp
+         Для всех выходных данных обновления не требуется.
+       CoreResGen:
+         Отсутствуют ресурсы, устаревшие по отношению к файлам своих источников. Пропуск формирования ресурсов.
+       ResourceCompile:
+         Для всех выходных данных обновления не требуется.
+       Link:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в НИЦ)\test_test\Debug\test_test.exe" /INCREMENTAL /NOLOGO /ASSEMBLYRESOURCE:Debug\test_test.Form1.resources /MANIFEST /ManifestFile:"Debug\test_test.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в НИЦ)\test_test\Debug\test_test.pdb" /ASSEMBLYDEBUG /SUBSYSTEM:WINDOWS /TLBID:1 /ENTRY:"main" /DYNAMICBASE /FIXED:NO /NXCOMPAT /MACHINE:X86 Debug\app.res
+         Debug\AssemblyInfo.obj
+         Debug\stdafx.obj
+         Debug\test_test.obj
+         "Debug\.NETFramework,Version=v4.0.AssemblyAttributes.obj"
+         test_test.vcxproj -> C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в НИЦ)\test_test\Debug\test_test.exe
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /outputresource:"C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в НИЦ)\test_test\Debug\test_test.exe;#1" /manifest Debug\test_test.exe.intermediate.manifest
+       FinalizeBuildStatus:
+         Файл "Debug\test_test.unsuccessfulbuild" удаляется.
+         Обращение к "Debug\test_test.lastbuildstate".
+     1>Построение проекта "C:\Users\ruslan\Desktop\Материалы\Materials\C++\Работа на занятии (Задачи)\CPP (в НИЦ)\test_test\test_test\test_test.vcxproj" завершено (целевые объекты build).
+
+Построение успешно завершено.
+
+Затраченное время: 00:00:01.56
